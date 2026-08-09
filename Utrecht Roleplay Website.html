@@ -92,20 +92,7 @@
       position: relative;
       overflow: hidden;
     }
-    .hero-card::after {
-      content: "";
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: conic-gradient(from 0deg, transparent, rgba(0,162,255,0.08), transparent 30%);
-      animation: spinSlow 18s linear infinite;
-      pointer-events: none;
-    }
-    @keyframes spinSlow {
-      to { transform: rotate(360deg); }
-    }
+    /* Effect achter logo verwijderd */
     .logo {
       width: 96px;
       height: 96px;
@@ -588,7 +575,6 @@
           <img src="https://i.postimg.cc/YCjYLxn5/image-Photoroom.png" alt="" width="18" height="18" style="object-fit:contain;flex-shrink:0;">
           Speel onze Game
         </a>
-        <!-- Belangrijk: geen href="#regels" meer, alleen JavaScript -->
         <button type="button" class="btn btn-secondary" id="rulesBtn">
           <img src="https://i.postimg.cc/cLzPyXtj/Utrecht-Roleplay-V2-Rond.png" alt="" width="18" height="18" style="border-radius:50%;object-fit:cover;flex-shrink:0;">
           Bekijk onze regels
@@ -601,17 +587,17 @@
       <div class="card-title">Mededelingen</div>
       <p class="card-sub">Hier zie je de belangrijkste updates van onze game</p>
       <div class="announcement">
-        <div class="ann-date">09 AUGUSTUS 2026 - 12:07</div>
+        <div class="ann-date">08 AUGUSTUS 2026 - 21:00</div>
         <h4>Welkom op onze Nieuwe Website!</h4>
         <p>Hier zullen de belangrijkste mededelingen komen over updates.</p>
       </div>
       <div class="announcement">
-        <div class="ann-date">09 AUGUSTUS 2026 - 12:11</div>
+        <div class="ann-date">08 AUGUSTUS 2026 - 21:02</div>
         <h4>Release Datum Utrecht Roleplay V2</h4>
-        <p>Op dit moment is er nog geen release datum bekend.</p>
+        <p>Op dit moment is er nog geen release datum bekend. (Laatst geüpdatet op 8-8-2026 21:02)</p>
       </div>
       <div class="announcement">
-        <div class="ann-date">09 AUGUSTUS 2026 - 21:15</div>
+        <div class="ann-date">08 AUGUSTUS 2026 - 21:05</div>
         <h4>Media Creators Gezocht!</h4>
         <p>Wil jij als eerste sneak peeks verspreiden en ben je goed in editen? Dan is dit iets voor jou.</p>
       </div>
@@ -854,12 +840,10 @@
     });
     document.addEventListener('dragstart', e => e.preventDefault());
 
-    // ===== Regels knop – GEEN hash meer → geen file:// waarschuwing =====
+    // ===== Regels knop =====
     document.getElementById('rulesBtn')?.addEventListener('click', () => {
       const target = document.getElementById('regels');
-      if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 
     // ===== Tabs =====
