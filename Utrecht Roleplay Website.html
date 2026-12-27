@@ -8,7 +8,7 @@
   <style>
     :root {
       --bg: #0f0f13;
-      --card: #1a1a22;a
+      --card: #ffffff;
       --card2: #121218;
       --border: #2a2a35;
       --accent: #00a2ff;
@@ -557,13 +557,238 @@
       .hero-card { padding: 18px 12px; }
       h1 { font-size: 1.2rem; }
     }
+
+    /* ===== Utrecht Roleplay: vernieuwd wit / zwart / groen thema ===== */
+    :root {
+      color-scheme: light;
+      --bg: #f4f7f4;
+      --card: #ffffff;
+      --card2: #f7faf7;
+      --border: #e1e9e1;
+      --accent: #168a45;
+      --accent-hover: #106d36;
+      --text: #171b18;
+      --muted: #68736b;
+      --danger: #d84b4b;
+      --success: #168a45;
+      --radius: 18px;
+      --radius-sm: 13px;
+      --shadow: 0 16px 42px rgba(20, 45, 28, .08);
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse 75% 38% at 50% -12%, rgba(22,138,69,.10), transparent 70%),
+        var(--bg);
+      color: var(--text);
+    }
+    body::before {
+      background:
+        radial-gradient(ellipse 70% 45% at 8% 0%, rgba(22,138,69,.08), transparent),
+        radial-gradient(ellipse 55% 35% at 95% 12%, rgba(0,0,0,.035), transparent);
+    }
+    .page { max-width: 860px; }
+    .hero-card {
+      background: linear-gradient(145deg, #fff 0%, #f5faf6 100%);
+      border: 1px solid #dce9df;
+      box-shadow: 0 22px 55px rgba(20,45,28,.10);
+      padding: 38px 28px;
+    }
+    .logo {
+      border: 3px solid #dce9df;
+      box-shadow: 0 10px 28px rgba(20,45,28,.14);
+    }
+    .logo:hover { border-color: var(--accent); }
+    h1, .card-title, .feature h3, .announcement h4,
+    .article-header h3, .rule strong { color: #111713; }
+    h1 { font-size: clamp(1.65rem, 4vw, 2.15rem); }
+    .sub, .card-sub, .feature p, .announcement p,
+    .rule span { color: var(--muted); }
+    .status-pill {
+      background: #eaf6ed;
+      border-color: #c9e6d0;
+      color: #13753a;
+    }
+    .btn { border-radius: 12px; }
+    .btn-primary {
+      background: #168a45;
+      color: #fff;
+      box-shadow: 0 7px 18px rgba(22,138,69,.18);
+    }
+    .btn-primary:hover {
+      background: #106d36;
+      box-shadow: 0 10px 24px rgba(22,138,69,.24);
+    }
+    .btn-secondary {
+      background: #fff;
+      color: #202820;
+      border: 1px solid #dce5dd;
+    }
+    .btn-secondary:hover {
+      border-color: #168a45;
+      color: #116d35;
+      background: #f4faf5;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e1e9e1;
+      box-shadow: 0 10px 30px rgba(20,45,28,.055);
+    }
+    .feature {
+      background: #f8fbf8;
+      border-color: #e4ece5;
+    }
+    .feature:hover {
+      border-color: #168a45;
+      box-shadow: 0 12px 26px rgba(22,138,69,.10);
+    }
+    .tabs { gap: 10px; }
+    .tab {
+      background: #f7faf7;
+      border-color: #dfe8e0;
+      color: #59645b;
+      border-radius: 11px;
+    }
+    .tab.active {
+      background: #168a45;
+      border-color: #168a45;
+      color: #fff;
+      box-shadow: 0 5px 15px rgba(22,138,69,.20);
+    }
+    .search-wrap input {
+      background: #fbfdfb;
+      border-color: #dfe8e0;
+      color: #171b18;
+    }
+    .search-wrap input:focus {
+      border-color: #168a45;
+      box-shadow: 0 0 0 4px rgba(22,138,69,.10);
+    }
+    .search-wrap input::placeholder, .search-icon { color: #89948b; }
+    .article {
+      background: #fbfdfb;
+      border-color: #e2eae3;
+    }
+    .article:hover { border-color: #b8d7bf; }
+    .article.open {
+      border-color: #168a45;
+      box-shadow: 0 0 0 1px rgba(22,138,69,.10);
+    }
+    .article-header:hover { background: rgba(22,138,69,.055); }
+    .article-header h3 { color: #202820; }
+    .arrow { color: #7d897f; }
+    .article.open .arrow { color: #168a45; }
+    .rule { border-bottom-color: #e9eee9; }
+    .rule-num {
+      background: #edf6ef;
+      border-color: #d7e9da;
+      color: #14763b;
+    }
+    .punish {
+      background: #fff1f0;
+      color: #c33f3f;
+      border-color: #f4d2cf;
+    }
+    .announcement {
+      background: #fbfdfb;
+      border-color: #e2eae3;
+      border-left-color: #168a45;
+    }
+    .announcement:hover { border-left-color: #101713; }
+    .ann-date { color: #168a45; }
+    .footer {
+      color: #78837a;
+      border-top-color: #e0e8e1;
+    }
+    .footer a { color: #536057; }
+    .footer a:hover { color: #168a45; }
+    .footer strong { color: #202820; }
+    .back-top {
+      background: #168a45;
+      box-shadow: 0 7px 20px rgba(22,138,69,.25);
+    }
+    .back-top:hover { background: #106d36; }
+    .toast {
+      background: #171d19;
+      border-color: #303b33;
+      color: #fff;
+    }
+    .no-results { color: #68736b; }
+
+    @media (min-width: 700px) {
+      body { padding-top: 28px; }
+      .hero-card { margin-bottom: 24px; }
+      .card { padding: 26px; margin-bottom: 20px; }
+      .features { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 480px) {
+      .hero-card { padding: 25px 17px; }
+      .tabs { flex-direction: row; }
+      .tab { font-size: .82rem; padding: 10px 7px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
   </style>
+
+  <style id="modern-urp-ui">
+  :root{--urp-green:#168447;--urp-green2:#20a45b;--urp-ink:#111713;--urp-muted:#68736b;--urp-line:#e4eae5;--urp-bg:#f5f8f5;--urp-white:#fff}
+  html{scroll-behavior:smooth;scroll-padding-top:100px}
+  body{padding:0!important;background:var(--urp-bg)!important;color:var(--urp-ink)!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;user-select:text!important}
+  body:before{display:none!important}
+  .page{max-width:1180px!important;padding:0 28px 60px!important;margin:0 auto!important}
+  .site-nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--urp-line);margin:0 0 42px;position:relative;z-index:5}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--urp-ink);font-size:13px;font-weight:900;letter-spacing:1.5px;line-height:1.2}
+  .brand img{width:44px;height:44px;border-radius:14px;object-fit:cover}.brand b{color:var(--urp-green)}.brand small{display:block;color:#8a958d;font-size:8px;letter-spacing:2px;margin-top:5px}
+  .nav-links{display:flex;align-items:center;gap:32px}.nav-links a{font-size:13px;font-weight:650;color:#667168;text-decoration:none;transition:.2s}.nav-links a:hover{color:var(--urp-green)}
+  .nav-join{background:var(--urp-green);color:#fff;text-decoration:none;padding:12px 19px;border-radius:10px;font-size:13px;font-weight:750;box-shadow:0 7px 18px #16844725}.nav-join span{margin-left:10px}
+  .hero-card{min-height:400px!important;display:flex;flex-direction:column;align-items:flex-start!important;justify-content:center;text-align:left!important;padding:64px 7%!important;border:0!important;border-radius:26px!important;background:linear-gradient(115deg,#101a13 0%,#14251a 58%,#1b3825 100%)!important;color:white!important;box-shadow:0 24px 60px #102b1b20!important;position:relative;isolation:isolate;margin-bottom:28px!important;overflow:hidden}
+  .hero-card:before{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff13;border-radius:50%;right:-65px;top:-150px;box-shadow:0 0 0 48px #ffffff08,0 0 0 96px #ffffff05;z-index:-1}
+  .hero-card:after{content:"";position:absolute;width:280px;height:280px;background:#1a9c5126;filter:blur(70px);right:12%;bottom:-180px;z-index:-1}
+  .hero-card .logo{width:66px!important;height:66px!important;border:2px solid #ffffff35!important;border-radius:19px!important;margin:0 0 24px!important;box-shadow:0 8px 25px #0004}
+  .hero-card h1{font-size:clamp(38px,6vw,66px)!important;letter-spacing:-2.7px!important;line-height:1.02!important;font-weight:850!important;color:#fff!important;margin:0 0 14px!important}
+  .hero-card .sub{font-size:17px!important;color:#c0d0c4!important;max-width:520px;margin:0 0 28px!important}
+  .hero-card .btn-row{justify-content:flex-start!important;gap:12px!important}
+  .btn{min-height:48px!important;padding:0 19px!important;border-radius:10px!important;font-size:13px!important;font-weight:750!important;box-shadow:none!important;transition:transform .2s,background .2s!important}
+  .btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--urp-green2)!important;color:#fff!important;border:1px solid var(--urp-green2)!important}.btn-secondary{background:#ffffff12!important;color:#fff!important;border:1px solid #ffffff2a!important}.btn-secondary:hover{background:#ffffff20!important}
+  .card{background:#fff!important;border:1px solid var(--urp-line)!important;border-radius:20px!important;padding:34px!important;box-shadow:0 8px 30px #152b1b08!important;margin-bottom:24px!important}
+  .eyebrow{font-size:10px;font-weight:850;letter-spacing:2px;color:var(--urp-green);margin-bottom:10px}
+  .card-title{font-size:27px!important;letter-spacing:-.8px!important;color:var(--urp-ink)!important;font-weight:820!important;margin-bottom:6px!important}
+  .card-sub{font-size:14px!important;color:var(--urp-muted)!important;margin-bottom:25px!important}
+  .announcement{background:#f8faf8!important;border:1px solid #e9eee9!important;border-left:3px solid var(--urp-green)!important;border-radius:12px!important;padding:19px 21px!important;margin:12px 0!important}
+  .ann-date{font-size:10px!important;letter-spacing:1px!important;font-weight:800!important;color:var(--urp-green)!important}.announcement h4{font-size:16px!important;color:#18221b!important;margin:7px 0 4px!important}.announcement p{font-size:13px!important;color:#68736b!important}
+  .features{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:13px!important}
+  .feature{background:#f8faf8!important;border:1px solid #e9eee9!important;border-radius:14px!important;padding:21px!important;text-align:left!important;transition:.2s!important}.feature:hover{transform:translateY(-3px);border-color:#b9d9c4!important;box-shadow:0 12px 25px #163c2010}
+  .feature-icon{width:44px!important;height:44px!important;border-radius:12px!important;background:#e8f5ec!important;color:var(--urp-green)!important;display:flex;align-items:center;justify-content:center;margin:0 0 17px!important}.feature-icon img{max-width:27px;max-height:27px;object-fit:contain}.feature h3{font-size:15px!important;color:#172019!important;margin-bottom:7px!important}.feature p{font-size:12px!important;color:#748078!important;line-height:1.6!important}
+  .rules-section{scroll-margin-top:25px}.tabs{display:flex!important;gap:8px!important;background:#f1f5f1!important;border-radius:12px!important;padding:5px!important;width:max-content!important;margin:22px 0 17px!important}.tab{border:0!important;border-radius:9px!important;padding:11px 18px!important;color:#657168!important;background:transparent!important;font-size:12px!important;font-weight:750!important}.tab.active{background:#fff!important;color:var(--urp-green)!important;box-shadow:0 2px 8px #102b1b12!important}
+  .search-wrap{position:relative!important;margin:0 0 18px!important}.search-wrap input{width:100%!important;background:#f8faf8!important;border:1px solid var(--urp-line)!important;border-radius:11px!important;padding:14px 16px 14px 44px!important;color:#172019!important;font-size:13px!important;outline:none!important}.search-wrap input:focus{border-color:#80bd94!important;box-shadow:0 0 0 3px #16844714!important}
+  .article{border:1px solid var(--urp-line)!important;border-radius:12px!important;margin:9px 0!important;overflow:hidden!important;background:#fff!important}.article-header{padding:17px 19px!important;color:#1b261e!important;font-size:14px!important}.article-header h3{font-size:14px!important;font-weight:750!important}.article.open .article-header{color:var(--urp-green)!important;background:#f8fbf8!important}.article-body{background:#fff!important}.rule{padding:13px 18px!important;border-top:1px solid #eff2ef!important}.rule-num{color:var(--urp-green)!important;font-weight:850!important}.rule strong{color:#202b23!important}.rule span:not(.rule-num){color:#69756d!important}
+  .footer{padding:28px 10px!important;color:#89948c!important;font-size:12px!important;text-align:center!important}.footer strong{color:#253329!important}.footer a{color:var(--urp-green)!important;text-decoration:none;font-weight:700}
+  .back-top{background:var(--urp-green)!important;box-shadow:0 8px 22px #16844735!important}.toast{background:#14251a!important}
+  .reveal{opacity:1!important;transform:none!important}
+  @media(max-width:760px){.page{padding:0 15px 40px!important}.site-nav{height:70px;margin-bottom:20px}.nav-links{display:none}.brand img{width:39px;height:39px}.nav-join{padding:11px 14px}.hero-card{min-height:365px!important;padding:38px 25px!important;border-radius:20px!important}.hero-card h1{letter-spacing:-1.7px!important}.hero-card .sub{font-size:15px!important}.hero-card .btn-row{flex-direction:column!important;align-items:stretch!important;width:100%}.hero-card .btn{width:100%!important;justify-content:center}.card{padding:23px 18px!important;border-radius:16px!important}.card-title{font-size:23px!important}.features{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}.feature{padding:15px!important}.feature-icon{margin-bottom:12px!important}.tabs{width:100%!important}.tab{flex:1;padding:11px 8px!important}}
+  @media(max-width:420px){.features{grid-template-columns:1fr!important}.hero-card{padding:32px 20px!important}.hero-card h1{font-size:39px!important}}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+
 </head>
 <body>
-  <div class="page">
+  <div class="page" id="top">
+  <header class="site-nav">
+    <a class="brand" href="#top"><img src="https://i.postimg.cc/44qwZBgX/Utrecht-Roleplay-V2-Logo.png" alt=""><span>UTRECHT <b>ROLEPLAY</b><small>OFFICIËLE COMMUNITY</small></span></a>
+    <nav class="nav-links" aria-label="Hoofdnavigatie"><a href="#top">Home</a><a href="#updates">Updates</a><a href="#community">Community</a><a href="#regels">Reglementen</a></nav>
+    <a class="nav-join" href="https://discord.gg/TUatNeSAZU" target="_blank" rel="noopener noreferrer">Word lid <span>↗</span></a>
+  </header>
+
     <!-- HERO -->
     <div class="hero-card reveal">
-      <img src="https://i.postimg.cc/cLzPyXtj/Utrecht-Roleplay-V2-Rond.png" alt="Utrecht Roleplay" class="logo">
+      <img src="https://i.postimg.cc/44qwZBgX/Utrecht-Roleplay-V2-Logo.png" alt="Utrecht Roleplay" class="logo">
       <h1>Utrecht Roleplay</h1>
       <p class="sub">De leukste roleplay server van Nederland.</p>
       <div class="btn-row">
@@ -583,8 +808,8 @@
     </div>
 
     <!-- MEDEDELINGEN -->
-    <div class="card reveal">
-      <div class="card-title">Mededelingen</div>
+    <div class="card reveal updates-section" id="updates">
+      <div class="eyebrow">NIEUWS & ONTWIKKELING</div><div class="card-title">Mededelingen</div>
       <p class="card-sub">Hier zie je de belangrijkste updates van onze game</p>
       <div class="announcement">
         <div class="ann-date">27 December 2026 - 15:11</div>
@@ -604,8 +829,8 @@
     </div>
 
     <!-- WAAROM -->
-    <div class="card reveal">
-      <div class="card-title">Waarom Utrecht Roleplay?</div>
+    <div class="card reveal community-section" id="community">
+      <div class="eyebrow">DIT MAAKT ONS ANDERS</div><div class="card-title">Waarom Utrecht Roleplay?</div>
       <p class="card-sub">Dit zijn onze kwaliteiten</p>
       <div class="features">
         <div class="feature">
@@ -654,8 +879,8 @@
     </div>
 
     <!-- REGELS -->
-    <div class="card reveal" id="regels">
-      <div class="card-title">Officiële Reglementen</div>
+    <div class="card reveal rules-section" id="regels">
+      <div class="eyebrow">SPEEL EERLIJK · SPEEL SAMEN</div><div class="card-title">Officiële Reglementen</div>
       <p class="card-sub">Lees de regels goed door. Gebruik de zoekbalk om snel iets te vinden.</p>
       <div class="tabs">
         <button class="tab active" data-tab="discord">Discord Regels</button>
@@ -663,14 +888,14 @@
       </div>
       <div class="search-wrap">
         <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-        <input type="text" id="rulesSearch" placeholder="Zoek in de regels..." autocomplete="off">
+        <input type="search" id="rulesSearch" aria-label="Zoek in de regels" placeholder="Zoek in de regels..." autocomplete="off">
       </div>
       <div class="no-results" id="noResults">Geen regels gevonden voor jouw zoekopdracht.</div>
 
       <!-- DISCORD PANEL -->
       <div class="rules-panel active" id="discord">
         <div class="article open">
-          <div class="article-header"><h3>Artikel 1 – Algemene Regels</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 1 – Algemene Regels</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">1.1</span><div><strong>Respect</strong><span>Iedereen binnen Utrecht Roleplay dient respectvol om te gaan met andere leden, spelers en moderators.</span></div></div>
             <div class="rule"><span class="rule-num">1.2</span><div><strong>Beledigingen</strong><span>Het is verboden om leden of moderators te beledigen, bedreigen, discrimineren of lastig te vallen.</span></div></div>
@@ -679,7 +904,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 2 – Discord Gebruik</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 2 – Discord Gebruik</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">2.1</span><div><strong>Kanaalgebruik</strong><span>Gebruik elk Discord-kanaal waarvoor het bedoeld is.</span></div></div>
             <div class="rule"><span class="rule-num">2.2</span><div><strong>Spam</strong><span>Spam, flooden en het onnodig sturen van berichten is verboden.</span></div></div>
@@ -689,7 +914,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 3 – Copyright & Eigendom</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 3 – Copyright & Eigendom</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">3.1</span><div><strong>Eigendom Utrecht Roleplay</strong><span>Alle logo's, afbeeldingen, teksten, systemen, documenten en andere content blijven eigendom van Utrecht Roleplay.</span></div></div>
             <div class="rule"><span class="rule-num">3.2</span><div><strong>Gebruik van Content</strong><span>Het kopiëren, verspreiden of gebruiken van Utrecht Roleplay-content zonder toestemming is verboden.</span></div></div>
@@ -699,7 +924,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 4 – Content & Veiligheid</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 4 – Content & Veiligheid</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">4.1</span><div><strong>Ongepaste Content</strong><span>Het delen van 18+, gewelddadige, haatdragende of illegale content is verboden.</span></div></div>
             <div class="rule"><span class="rule-num">4.2</span><div><strong>Schadelijke Links</strong><span>Het versturen van virussen, verdachte links of schadelijke bestanden is verboden.</span></div></div>
@@ -707,7 +932,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 5 – Tickets & Hulp</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 5 – Tickets & Hulp</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">5.1</span><div><strong>Tickets</strong><span>Maak alleen een ticket aan wanneer je daadwerkelijk hulp nodig hebt.</span></div></div>
             <div class="rule"><span class="rule-num">5.2</span><div><strong>Ticket Misbruik</strong><span>Het misbruiken van tickets of moderators onnodig lastigvallen is verboden.</span></div></div>
@@ -715,7 +940,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 6 – Straffen</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 6 – Straffen</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">6.1</span><div><strong>Waarschuwing</strong><span>Bij een overtreding kan een waarschuwing worden gegeven.</span></div></div>
             <div class="rule">
@@ -740,7 +965,7 @@
       <!-- ROBLOX PANEL -->
       <div class="rules-panel" id="roblox">
         <div class="article open">
-          <div class="article-header"><h3>Artikel 1 – Algemene Roleplay Regels</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 1 – Algemene Roleplay Regels</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">1.1</span><div><strong>Realistisch Spelen</strong><span>Iedere speler dient realistisch te handelen en de roleplay serieus te nemen.</span></div></div>
             <div class="rule"><span class="rule-num">1.2</span><div><strong>Fail Roleplay</strong><span>Het expres verpesten van roleplay of onrealistische acties uitvoeren is verboden.</span></div></div>
@@ -750,7 +975,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 2 – Combat Regels</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 2 – Combat Regels</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">2.1</span><div><strong>RDM (Random Deathmatch)</strong><span>Het aanvallen of uitschakelen van spelers zonder geldige roleplay reden is verboden.</span></div></div>
             <div class="rule"><span class="rule-num">2.2</span><div><strong>VDM (Vehicle Deathmatch)</strong><span>Het gebruiken van voertuigen om spelers expres aan te rijden zonder geldige reden is verboden.</span></div></div>
@@ -759,7 +984,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 3 – Voertuig Regels</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 3 – Voertuig Regels</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">3.1</span><div><strong>Realistisch Rijden</strong><span>Bestuur voertuigen op een realistische manier.</span></div></div>
             <div class="rule"><span class="rule-num">3.2</span><div><strong>Verkeersregels</strong><span>Houd je aan de verkeersregels wanneer dit binnen de roleplay situatie past.</span></div></div>
@@ -768,7 +993,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 4 – Exploits & Cheats</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 4 – Exploits & Cheats</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">4.1</span><div><strong>Cheats</strong><span>Het gebruiken van hacks, cheats of externe programma's om voordeel te krijgen is verboden.</span></div></div>
             <div class="rule"><span class="rule-num">4.2</span><div><strong>Exploits</strong><span>Het misbruiken van bugs of fouten in de game is verboden.</span></div></div>
@@ -777,7 +1002,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 5 – Gedrag In-Game</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 5 – Gedrag In-Game</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">5.1</span><div><strong>Respect</strong><span>Behandel andere spelers, moderators en bezoekers met respect.</span></div></div>
             <div class="rule"><span class="rule-num">5.2</span><div><strong>Trollen</strong><span>Trollen of expres de roleplay verstoren is verboden.</span></div></div>
@@ -786,7 +1011,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 6 – Moderator Regels</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 6 – Moderator Regels</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">6.1</span><div><strong>Moderator Instructies</strong><span>Aanwijzingen van moderators dienen opgevolgd te worden.</span></div></div>
             <div class="rule"><span class="rule-num">6.2</span><div><strong>Moderator Misbruik</strong><span>Het misbruiken van moderatorrechten is verboden.</span></div></div>
@@ -794,7 +1019,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 7 – Copyright & Eigendom</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 7 – Copyright & Eigendom</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">7.1</span><div><strong>Eigendom Utrecht Roleplay</strong><span>Logo's, systemen, gebouwen, ontwerpen, teksten, scripts en andere content zijn eigendom van Utrecht Roleplay.</span></div></div>
             <div class="rule"><span class="rule-num">7.2</span><div><strong>Kopiëren</strong><span>Het kopiëren, verspreiden of gebruiken van content zonder toestemming is verboden.</span></div></div>
@@ -803,7 +1028,7 @@
           </div></div>
         </div>
         <div class="article">
-          <div class="article-header"><h3>Artikel 8 – Straffen</h3><span class="arrow">▼</span></div>
+          <div class="article-header" role="button" tabindex="0" aria-expanded="false"><h3>Artikel 8 – Straffen</h3><span class="arrow">▼</span></div>
           <div class="article-body"><div class="article-body-inner">
             <div class="rule"><span class="rule-num">8.1</span><div><strong>Waarschuwing</strong><span>Bij lichte overtredingen kan een waarschuwing worden gegeven.</span></div></div>
             <div class="rule"><span class="rule-num">8.2</span><div><strong>Tijdelijke Straffen</strong><span>Overtredingen kunnen leiden tot een kick, tijdelijke ban of andere maatregelen.</span></div></div>
@@ -828,17 +1053,11 @@
 
   <script>
     // ===== Anti-copy =====
-    document.addEventListener('copy', e => { e.preventDefault(); showToast('Kopiëren is niet toegestaan'); });
-    document.addEventListener('cut', e => { e.preventDefault(); showToast('Kopiëren is niet toegestaan'); });
-    document.addEventListener('contextmenu', e => {
-      if (e.target.closest('#discordBtn')) return;
-      e.preventDefault();
-    });
-    document.addEventListener('selectstart', e => {
-      if (e.target.closest('#rulesSearch')) return;
-      e.preventDefault();
-    });
-    document.addEventListener('dragstart', e => e.preventDefault());
+    // Tekst selecteren en kopiëren blijft toegankelijk.
+
+
+
+
 
     // ===== Regels knop =====
     document.getElementById('rulesBtn')?.addEventListener('click', () => {
@@ -858,15 +1077,31 @@
       });
     });
 
-    // ===== Accordion =====
+    // ===== Accordion: muis + toetsenbord =====
     document.querySelectorAll('.article-header').forEach(header => {
-      header.addEventListener('click', () => {
+      const toggleArticle = () => {
         const article = header.parentElement;
         const panel = article.closest('.rules-panel');
         const isOpen = article.classList.contains('open');
-        panel.querySelectorAll('.article').forEach(a => a.classList.remove('open'));
-        if (!isOpen) article.classList.add('open');
+        panel.querySelectorAll('.article').forEach(a => {
+          a.classList.remove('open');
+          a.querySelector('.article-header')?.setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          article.classList.add('open');
+          header.setAttribute('aria-expanded', 'true');
+        }
+      };
+      header.addEventListener('click', toggleArticle);
+      header.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          toggleArticle();
+        }
       });
+      if (header.parentElement.classList.contains('open')) {
+        header.setAttribute('aria-expanded', 'true');
+      }
     });
 
     // ===== Search =====
@@ -927,9 +1162,11 @@
     // Discord rechtermuisklik = link kopiëren
     document.getElementById('discordBtn')?.addEventListener('contextmenu', e => {
       e.preventDefault();
-      navigator.clipboard?.writeText('https://discord.gg/TUatNeSAZU').then(() => {
-        showToast('Discord link gekopieerd!');
-      });
+      if (navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText('https://discord.gg/TUatNeSAZU')
+          .then(() => showToast('Discord link gekopieerd!'))
+          .catch(() => showToast('Kopiëren is niet beschikbaar in deze browser.'));
+      }
     });
   </script>
 </body>
